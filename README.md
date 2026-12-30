@@ -35,3 +35,13 @@ this is taken from copy.sh's v86 emulator:
 <img width="582" height="361" alt="image" src="https://github.com/user-attachments/assets/c917e924-57f2-46f4-a528-c0ccaafa968d" />
 <img width="587" height="362" alt="image" src="https://github.com/user-attachments/assets/371afeaa-16bc-47bb-994f-f0faf7d5223e" />
 
+users
+
+- turlum25
+
+  
+ password: userpass
+
+- root
+  
+ password: rootpass
