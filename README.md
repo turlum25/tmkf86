@@ -22,6 +22,18 @@ yes, but has fixes from ai.
 
 two days
 
+# build
+
+dependencies:
+- nasm
+- open watcom v2
+- x86_64 computer
+- qemu-system-i386
+- linux or intel macos
+
+run b.sh in the kernel folder. the kernel will automatically start up
+that's it
+
 # running programs
 
 - compile .bin stuff at org 0x100 since this has a fixed program point
