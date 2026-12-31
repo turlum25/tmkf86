@@ -1,5 +1,5 @@
 # tmkf86
-tmkf86 is a terribly handmade unix-like monolithic kernel for 8086 and over
+tmkf86 (terribly made kernel for 8086) is a terribly handmade unix-like monolithic kernel for 8086 and over
 
 # what does this kernel have?
 - some posix syscalls
